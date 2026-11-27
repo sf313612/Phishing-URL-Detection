@@ -125,7 +125,7 @@ Random and domain-based splitting produced similarly high evaluation scores.
 | Random Split | 99.99% | 99.99% | 100.00% |
 | Domain-based Split | 99.96% | 99.96% | 100.00% |
 
-![Evaluation Strategy Comparison](results/figures/Evaluation%20Strategy%20Comparison.pngg)
+![Evaluation Strategy Comparison](results/figures/Evaluation%20Strategy%20Comparison.png)
 
 The small difference suggests that the model maintained high performance under domain-based evaluation. However, these results should be interpreted in the context of the dataset and the evaluation methodology.
 
